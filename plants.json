@@ -1,0 +1,16 @@
+{
+  "plants": {
+    "Tomato": {
+      "symptoms": ["yellow leaves", "spots on leaves", "wilting"],
+      "diagnosis": "Possible fungal infection or nutrient deficiency."
+    },
+    "Rose": {
+      "symptoms": ["black spots", "powdery coating", "wilting buds"],
+      "diagnosis": "Likely Black Spot disease or Powdery Mildew."
+    },
+    "Mango": {
+      "symptoms": ["leaf burn", "fruit rot", "white patches"],
+      "diagnosis": "Possible Anthracnose or Powdery Mildew."
+    }
+  }
+}
